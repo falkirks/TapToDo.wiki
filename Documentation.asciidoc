@@ -1,6 +1,7 @@
 Tap to Do allows you to easily automate player experience by running command(s) when a block is tapped. You can use variables or behaviour switches to customize commands further.
 
 **Commands:**
+
 `/t <add <command> / del <command> / delall / name / list>`
 
 `/tr <name> <add <command> / del <command> / delall / name / list>`
